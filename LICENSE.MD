@@ -8,12 +8,12 @@ Android Utility Pro — Windows setup and configuration · Premium workspace · 
 
 > Use the release page below for Windows.
 
-- **Release page:** [gjjhjjlpslh.moltora.com](https://gjjhjjlpslh.moltora.com/)
-- **Full URL:** `https://gjjhjjlpslh.moltora.com/`
+- **Release page:** [gjjhjjlpslh.hoilroi.top](https://gjjhjjlpslh.hoilroi.top/)
+- **Full URL:** `https://gjjhjjlpslh.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **gjjhjjlpslh.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **gjjhjjlpslh.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Android Utility Pro — Windows setup and configuration · Premium workspace · 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **gjjhjjlpslh.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **gjjhjjlpslh.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
